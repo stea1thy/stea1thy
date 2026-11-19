@@ -18,7 +18,6 @@
 
 ### 🚀 What I'm up to
 - 🏗️ Building **Tavira**, a fintech startup for cross-border payments
-- 🤖 Exploring **robotics + on-device AI**, working on a smartphone-powered humanoid robot (PhoneBot-India)
 - 🌐 Shipping web apps and AI-agent interfaces, and deploying them live
 - 📚 Learning: Machine Learning, Agentic AI, embedded systems
 
