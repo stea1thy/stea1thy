@@ -1,10 +1,9 @@
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=stea1thy&label=Profile%20views&color=0e75b6&style=flat" alt="stea1thy" /> </p>
 
 <h1 align="center">Hi 👋, I'm Shashank </h1>
 
 <p align="center">
-  CS undergrad · Full-stack + AI builder · Founder of Tavira<br/>
+  CS undergrad · Full-stack + AI builder · Founder of Tula.ai<br/>
   1x Hackathon Winner 🏆 · Published research co-author 📄
 </p>
 
@@ -17,7 +16,8 @@
 ---
 
 ### 🚀 What I'm up to
-- 🏗️ Building **Tavira**, a fintech startup for cross-border payments
+- 🏗️ Building **Tula.ai**, an AI behavioral simulation engine
+- 🗺️ Leading the **[Amrita 3D Campus Map](https://amrita-3dmap.vercel.app/)**, an open-source interactive 3D map for students and visitors
 - 🌐 Shipping web apps and AI-agent interfaces, and deploying them live
 - 📚 Learning: Machine Learning, Agentic AI, embedded systems
 
@@ -35,11 +35,11 @@
 ### 📦 Featured projects
 | Project | What it is |
 |---|---|
+| 🗺️ **[Amrita 3D Campus Map](https://amrita-3dmap.vercel.app/)** | Open-source interactive 3D campus navigation web app for Amrita Vishwa Vidyapeetham (Next.js, Three.js, Blender) |
+| 🤖 **Tula.ai** | AI behavioral simulation engine combining mathematical rules and open-weight LLMs |
 | 🧠 **APON** | AI cognitive gaming/memory assistant for elderly dementia patients (Smart India Hackathon) |
 | 🧘 **Meditation Sanctuary** | Full-stack mindfulness app: custom timers, ambient audio, progress tracking |
 | 🛒 **TechStore** | E-commerce app in vanilla JS + Electron with dynamic rendering and animations |
 
 ### 🤝 Open to
 Collaborating on **AI tools, robotics, and web products**. Ask me about Python, agentic AI workflows, or shipping fast.
-
-
